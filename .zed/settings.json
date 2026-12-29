@@ -1,0 +1,55 @@
+{
+  "formatter": {
+    "language_server": {
+      "name": "biome"
+    }
+  },
+  "format_on_save": "on",
+  "code_actions_on_format": {
+    "source.fixAll.biome": true,
+    "source.organizeImports.biome": true
+  },
+  "languages": {
+    "TypeScript": {
+      "language_servers": [
+        "vtsls",
+        "biome",
+        "!typescript-language-server",
+        "!typescript-ls",
+        "!eslint",
+        "!oxlint",
+        "!oxfmt",
+        "!tailwindcss-language-server"
+      ]
+    },
+    "TSX": {
+      "language_servers": [
+        "vtsls",
+        "biome",
+        "!typescript-language-server",
+        "!typescript-ls",
+        "!eslint",
+        "!oxlint",
+        "!oxfmt",
+        "!tailwindcss-language-server"
+      ]
+    },
+    "JavaScript": {
+      "language_servers": [
+        "vtsls",
+        "biome",
+        "!typescript-language-server",
+        "!typescript-ls",
+        "!eslint",
+        "!oxlint",
+        "!oxfmt"
+      ]
+    },
+    "JSON": {
+      "language_servers": ["json-language-server", "biome", "!oxfmt"]
+    },
+    "JSONC": {
+      "language_servers": ["json-language-server", "biome", "!oxfmt"]
+    }
+  }
+}
